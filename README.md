@@ -1,4 +1,3 @@
-# Sales-Performance-Profitability-Dashboard
 # Sales Performance & Profitability Dashboard
 
 ## 📊 Project Overview
