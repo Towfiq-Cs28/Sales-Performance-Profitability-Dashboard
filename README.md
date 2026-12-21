@@ -130,7 +130,9 @@ sales-profitability-dashboard/
 │
 └── .gitignore
 ```
+## 🖼️ Dashboard Preview
 
+![Sales Performance & Profitability Dashboard](https://github.com/Towfiq-Cs28/Sales-Performance-Profitability-Dashboard/blob/main/Dashboard.png) 
 
 
 ## 📊 Expected Outcomes
